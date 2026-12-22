@@ -57,3 +57,10 @@ TestResult.xml
 nunit-*.xml
 /.vs/*
 /.idea/*
+
+# Local secrets
+.env
+.env.*
+.dev.vars*
+!.env.example
+!.dev.vars.example
